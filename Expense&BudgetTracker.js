@@ -111,6 +111,7 @@ const startingBudget = function () {
   };
 };
 
+let currentBudget = startingBudget();
 const transactions = [
   {id: 5, category: "movie", amount: 200, type: "expense"},
   {id: 4, category: "salary", amount: 15000, type: "income"},
@@ -118,6 +119,6 @@ const transactions = [
   {id: 2, category: "movie", amount: 600, type: "expense"},
   {id: 1, category: "food", amount: 600, type: "expense"},
 ];
-let currentBudget = startingBudget();
 const newBudget = expenseBudgetTracker(transactions, currentBudget);
+
 console.log(newBudget);
